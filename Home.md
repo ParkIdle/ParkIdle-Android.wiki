@@ -30,7 +30,7 @@
 | Widget Integration |      ❌       | 
 | Parking spots prevision |      ❌      |  
 
-**More about it**: [Project](https://github.com/lim996/parkidle/projects/1)
+**More about it**: [Project](https://github.com/ParkIdle/ParkIdle-Android/projects/1)
 
 # Scenario
 Simone is a car-driver. Every morning he wakes up a 7AM to not be late on work. He has to be in office (via Ariosto) at 8:30AM and he needs only 30 minutes (average) to reach his office. Simple. He leaves home at 8 o’clock. At 8:30AM he is along via Ariosto. Now he needs to park his car. Obviously if he his lucky he immediately find an empty parking spot near his office, but he can't be that lucky everyday. 
