@@ -5,7 +5,7 @@
 ### Mapbox: https://www.mapbox.com/developers/ \(our maps API)
 
 # Progress
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **1st Milestone**
+**1st Milestone** - [Presentation](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/ParkIdleMilestone1-Presentation.pdf)
 
 | Feature       | Status        |
 | ------------- |:-------------:|
@@ -14,7 +14,7 @@
 | Navigation    |      ✅       |  
 | Data Collecting|      ✅       |  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **2nd Milestone**
+**2nd Milestone**
 
 | Feature       | Status        |
 | ------------- |:-------------:|
@@ -23,7 +23,7 @@
 | Saving coordinates where your parked    |      ❌        |  
 | Account data management|     ❌        |  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **3rd Milestone**
+**3rd Milestone**
 
 | Feature       | Status        |
 | ------------- |:-------------:|
