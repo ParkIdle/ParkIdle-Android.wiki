@@ -46,12 +46,12 @@ Simone with his smartphone finds *ParkIdle* in the store and downloads it. With 
 # Screenshots
 **Login** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 **Sidebar**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-**Map**
 
 ![LoginScreenshot](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/login.png)
-![MapScreenshot](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/map.png)
 ![SidebarScreenshot](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/sidebar.png)
+
+**Map**
+![MapScreenshot](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/map.png)
 
 **NavigationUI** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Navigation**
 
