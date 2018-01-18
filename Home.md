@@ -1,7 +1,7 @@
 ![ParkIdle_Logo](https://github.com/lim996/lim996.github.io/blob/master/res/parkidle_off_traspGREEN500.png)
 # Useful links
 
-### Official Site: https://lim996.github.io/
+### Official Site: https://parkidle.github.io/
 ### Mapbox: https://www.mapbox.com/developers/ \(our maps API)
 
 # Progress
