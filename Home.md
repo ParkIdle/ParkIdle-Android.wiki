@@ -43,7 +43,7 @@ Simone with his smartphone finds *ParkIdle* in the store and downloads it. With 
 
 *Imagine it in a bigger perspective, a **real community** which shares their **leaving**/**arrival activities** helping other to **save their time and their fuel**. But there’s more: everyone will contribute to **reduce the traffic pollution** and to **retrieve accurated traffic data**.*
 
-![Scenario](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/scenario.jpg)
+![Scenario](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/scenario720.jpg)
 
 # Screenshots
 **Login** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
