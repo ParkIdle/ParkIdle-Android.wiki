@@ -19,9 +19,9 @@
 | Feature       | Status        |
 | ------------- |:-------------:|
 | Battery Saving |      ❌       | 
-| Detection of already taken parking spots |      ❌      |  
-| Saving coordinates where your parked    |      ❌        |  
-| Account data management|     ❌        |  
+| Detection of already taken parking spots |      ✅      |  
+| Saving coordinates where your parked    |      ✅        |  
+| Account data management|     ✅        |  
 
 **3rd Milestone**
 
