@@ -14,7 +14,7 @@
 | Navigation    |      ✅       |  
 | Data Collecting|      ✅       |  
 
-**2nd Milestone**
+**2nd Milestone** - [Presentation](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/ParkIdleMilestone2-Presentation.pdf)
 
 | Feature       | Status        |
 | ------------- |:-------------:|
