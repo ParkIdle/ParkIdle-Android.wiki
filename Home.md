@@ -4,7 +4,7 @@
 ### Official Site: https://parkidle.github.io/
 ### Mapbox: https://www.mapbox.com/developers/ \(our maps API)
 
-# [Alpha Release](https://play.google.com/apps/testing/app.parkidle)  
+# :gem: [Alpha Release](https://play.google.com/apps/testing/app.parkidle) :gem: 
 
 # Progress
 **1st Milestone** - [Presentation](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/ParkIdleMilestone1-Presentation.pdf)
