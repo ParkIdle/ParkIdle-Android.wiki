@@ -2,6 +2,7 @@
 # Useful links
 
 ### Official Site: https://parkidle.github.io/
+### Documentation: https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/Parkidle%20Docs.pdf
 ### Mapbox: https://www.mapbox.com/developers/ \(our maps API)
 
 # :gem: [Beta Release](https://play.google.com/apps/testing/pi.parkidle) :gem: 
@@ -29,8 +30,8 @@
 
 | Feature       | Status        |
 | ------------- |:-------------:|
-| Widget Integration |      ❌       | 
-| Parking spots prevision |      ❌      |  
+| Workplace and Homeplace |      ✅       | 
+| Settings and Preferences |      ✅      |  
 
 **More about it**: [Project](https://github.com/ParkIdle/ParkIdle-Android/projects/1)
 
@@ -47,18 +48,4 @@ Simone with his smartphone finds *Parkidle* in the store and downloads it. With 
 
 ![Scenario](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/scenario720.jpg)
 
-# Screenshots
-**Login** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-**Sidebar**
-
-![LoginScreenshot](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/new-login.png)
-![SidebarScreenshot](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/sidebar-new.png)
-
-**Map**
-
-![MapScreenshot](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/new-map.png)
-
-**NavigationUI** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Navigation**
-
-![Navigation1Screenshot](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/navigation1.png)
-![Navigation2Screenshot](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/navigation2.png)
+More about it: [Documentation](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/Parkidle%20Docs.pdf)
