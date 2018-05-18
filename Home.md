@@ -1,9 +1,9 @@
 ![ParkIdle_Logo](https://github.com/lim996/lim996.github.io/blob/master/res/parkidle_off_traspGREEN500.png)
 # Useful links
 
-### Official Site: https://parkidle.github.io/
-### Documentation: https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/Parkidle%20Docs.pdf
-### Mapbox: https://www.mapbox.com/developers/ \(our maps API)
+### [Official Site](https://parkidle.github.io/)
+### [Documentation](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/Parkidle%20Docs.pdf)
+### [Mapbox](https://www.mapbox.com/developers/) \(our maps API)
 
 # :gem: [Beta Release](https://play.google.com/apps/testing/pi.parkidle) :gem: 
 
@@ -48,4 +48,4 @@ Simone with his smartphone finds *Parkidle* in the store and downloads it. With 
 
 ![Scenario](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/scenario720.jpg)
 
-More about it: [Documentation](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/Parkidle%20Docs.pdf)
+### In depth [Documentation](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/Parkidle%20Docs.pdf)
