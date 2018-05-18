@@ -48,4 +48,4 @@ Simone with his smartphone finds *Parkidle* in the store and downloads it. With 
 
 ![Scenario](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/screenshots/scenario720.jpg)
 
-### In depth [Documentation](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/Parkidle%20Docs.pdf)
+### More details here: [Documentation](https://github.com/ParkIdle/ParkIdle-Android/blob/master/documentation/presentations/Parkidle%20Docs.pdf)
